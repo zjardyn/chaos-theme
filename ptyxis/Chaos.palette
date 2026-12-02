@@ -1,0 +1,26 @@
+[Palette]
+Name=Chaos
+Background=#161616
+Foreground=#E6E1DC
+Cursor=#FFFFFF
+Color0=#141414
+Color1=#CF6A4C
+Color2=#58C554
+Color3=#FDC251
+Color4=#00AEEF
+Color5=#BE53E6
+Color6=#1EDAFB
+Color7=#E6E1DC
+Color8=#595959
+Color9=#FF308F
+Color10=#8DFF0A
+Color11=#FFFF89
+Color12=#7587A6
+Color13=#BE53E6
+Color14=#1EDAFB
+Color15=#FFFFFF
+
+# Chaos — dark palette for Ptyxis. Import it (Ptyxis ignores hand-placed files):
+#   ptyxis --import-palette ptyxis/Chaos.palette
+# then choose Chaos for the profile. Replacing an installed palette means
+# deleting ~/.local/share/org.gnome.Ptyxis/palettes/Chaos.palette first.
