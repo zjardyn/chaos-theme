@@ -1,4 +1,4 @@
-# chaos-light.sh — the RStudio Chaos palette for paper-background terminals.
+# chaos-light.sh — the Chaos palette for paper-background terminals.
 # Chaos hues darkened for contrast on the light background. Same OSC recolor
 # of the 16 ANSI slots plus background, foreground, cursor and selection.
 #

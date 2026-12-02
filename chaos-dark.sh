@@ -1,4 +1,4 @@
-# chaos-dark.sh — the RStudio Chaos neon palette for any xterm-compatible
+# chaos-dark.sh — the Chaos neon palette for any xterm-compatible
 # terminal (Ghostty, kitty, WezTerm, alacritty, iTerm2, xterm). Recolors the
 # 16 ANSI slots plus background, foreground, cursor and selection of the
 # current terminal tab via OSC escape sequences.

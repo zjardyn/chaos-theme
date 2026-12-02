@@ -1,4 +1,4 @@
-# Chaos — dark (RStudio Chaos neon on near-black)
+# Chaos — dark (neon on near-black)
 
 background = #161616
 foreground = #E6E1DC
@@ -11,7 +11,7 @@ cursor-text = #161616
 
 background-opacity = 0.80
 
-# RStudio Chaos — neon ANSI palette
+# Neon ANSI palette
 palette = 0=#141414
 palette = 1=#CF6A4C
 palette = 2=#58C554
