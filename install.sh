@@ -11,5 +11,4 @@ cp "$here/ghostty/chaos-dark" "$here/ghostty/chaos-light" "$dest/"
 echo "Ghostty themes installed to $dest"
 echo "Set 'theme = chaos-dark' or 'theme = chaos-light' in ~/.config/ghostty/config"
 echo
-echo "Prompt (zsh):   source $here/themes/chaos.zsh"
-echo "Prompt (bash):  source $here/themes/chaos.bash"
+echo "Shell palette:  source $here/chaos-dark.sh  (or chaos-light.sh) in ~/.zshrc or ~/.bashrc"
