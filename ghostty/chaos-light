@@ -1,0 +1,30 @@
+# Chaos — light (paper background, Chaos hues darkened for contrast)
+
+background = #F4F1EA
+foreground = #262626
+
+selection-background = #D5CFB4
+selection-foreground = #262626
+
+cursor-color = #262626
+cursor-text = #F4F1EA
+
+background-opacity = 0.95
+
+palette = 0=#262626
+palette = 1=#B5432B
+palette = 2=#3A8C36
+palette = 3=#A87E00
+palette = 4=#0077B8
+palette = 5=#9137C2
+palette = 6=#0089B6
+palette = 7=#5A5A52
+
+palette = 8=#6E6E6E
+palette = 9=#C7156E
+palette = 10=#2F7A00
+palette = 11=#A08C00
+palette = 12=#4F698C
+palette = 13=#9137C2
+palette = 14=#0089B6
+palette = 15=#262626

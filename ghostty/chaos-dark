@@ -1,0 +1,31 @@
+# Chaos — dark (RStudio Chaos neon on near-black)
+
+background = #161616
+foreground = #E6E1DC
+
+selection-background = #494836
+selection-foreground = #E6E1DC
+
+cursor-color = #FFFFFF
+cursor-text = #161616
+
+background-opacity = 0.80
+
+# RStudio Chaos — neon ANSI palette
+palette = 0=#141414
+palette = 1=#CF6A4C
+palette = 2=#58C554
+palette = 3=#FDC251
+palette = 4=#00AEEF
+palette = 5=#BE53E6
+palette = 6=#1EDAFB
+palette = 7=#E6E1DC
+
+palette = 8=#595959
+palette = 9=#FF308F
+palette = 10=#8DFF0A
+palette = 11=#FFFF89
+palette = 12=#7587A6
+palette = 13=#BE53E6
+palette = 14=#1EDAFB
+palette = 15=#FFFFFF
