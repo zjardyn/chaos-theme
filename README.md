@@ -1,6 +1,6 @@
 # chaos-theme
 
-The Chaos neon color palette. Colors only.
+The Chaos neon color palette.
 
 Shell (zsh or bash), add to `~/.zshrc` or `~/.bashrc`:
 
