@@ -55,9 +55,7 @@
     },
     "background": {
       "base": "$hue.neutral.900",
-      "selection": {
-        "base": "#494836"
-      },
+      "selection": "#494836",
       "raised": {
         "base": "#1D1D1D",
         "high": "#222222",
@@ -301,9 +299,7 @@
     },
     "background": {
       "base": "$hue.neutral.900",
-      "selection": {
-        "base": "#494836"
-      },
+      "selection": "#494836",
       "raised": {
         "base": "#1D1D1D",
         "high": "#222222",
@@ -547,9 +543,7 @@
     },
     "background": {
       "base": "$hue.neutral.900",
-      "selection": {
-        "base": "#D5CFB4"
-      },
+      "selection": "#D5CFB4",
       "raised": {
         "base": "#EDE8DC",
         "high": "#E4DFD1",
